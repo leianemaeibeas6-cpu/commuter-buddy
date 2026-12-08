@@ -6,8 +6,8 @@ College of Computing and Multimedia Studies, University of Camarines Norte · 1s
 
 | | |
 |---|---|
-| **Live website** | `https://__________________` *(add your link after deploying, see Section 8)* |
-| **Group members** | `__________________` |
+| **Live website** | `https://leianemaeibeas6-cpu.github.io/commuter-buddy/` *(add your link after deploying, see Section 8)* |
+| **Group members** | `Bravo, Kristine Joy O., Dames, Anjelle Rhianne C., Doma, Jarrah Gail G., Ibeas, Leiane Mae C.` |
 | **Based on** | Commuter Buddy Android app (Midterm project, Java / Android Studio) |
 
 ---
